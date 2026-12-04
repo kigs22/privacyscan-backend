@@ -19,7 +19,7 @@ const generateOTP = () =>
 // ── Send OTP Email ─────────────────────────────────────────────────────────
 const sendOTPEmail = async (email, otp) => {
   await resend.emails.send({
-    from: 'PrivacyScan <noreply@support.pesagate.com>',
+    from: 'PrivacyScan <noreply@mail.pesagate.com>',
     to:      email,
     subject: `Your PrivacyScan verification code: ${otp}`,
     html: `
