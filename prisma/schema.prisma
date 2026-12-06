@@ -110,15 +110,20 @@ model ScanEvent {
 }
 
 model User {
-  id            String    @id @default(uuid())
-  email         String    @unique
-  deviceId      String?
-  isVerified    Boolean   @default(false)
-  sessionToken  String?
-  otp           String?
-  otpExpiresAt  DateTime?
-  otpAttempts   Int       @default(0)
-  lastLoginAt   DateTime?
-  createdAt     DateTime  @default(now())
-  updatedAt     DateTime  @updatedAt
+  id                String    @id @default(uuid())
+  email             String    @unique
+  fullName          String?
+  termsAcceptedAt   DateTime?
+  termsVersion      String?
+  privacyAcceptedAt DateTime?
+  privacyVersion    String?
+  deviceId          String?
+  isVerified        Boolean   @default(false)
+  sessionToken      String?
+  otp               String?
+  otpExpiresAt      DateTime?
+  otpAttempts       Int       @default(0)
+  lastLoginAt       DateTime?
+  createdAt         DateTime  @default(now())
+  updatedAt         DateTime  @updatedAt
 }
